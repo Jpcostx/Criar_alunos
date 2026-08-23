@@ -1,0 +1,2 @@
+Nome do Aluno;Num Matricula;Curso
+João Pedro de Almeida Costa;25204708360018;ADS
